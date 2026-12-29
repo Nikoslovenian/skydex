@@ -1,7 +1,7 @@
 ---
 id: j2123-1036-radio-fading
 name: "RBS 1742"
-short_description: "A nearby galaxy listed as a blazar was bright in radio and X-rays in the 1990s. Its radio source has since faded about 47 times."
+short_description: "A nearby galaxy listed as a blazar was bright in radio in the 1990s and has since faded about 47 times."
 claim: "The radio source in the galaxy RBS 1742 (BZB J2123-1036, z = 0.0227) faded from 99.9 ± 0.5 mJy/beam at 1.4 GHz in NVSS (1993-1996) to 2.1 ± 0.5 mJy/beam at 1.37 GHz in RACS-mid (2020-2022), measured at the same 45 arcsec resolution: about 47 times, and at least 26 times at 3 sigma. Catalogued X-ray fluxes also fell, by roughly 7 times between ROSAT (1990-1991) and Swift (December 2015). The galaxy is catalogued as a BL Lac object, but at its catalogued redshift, flagged as reliable, it is about 5 magnitudes fainter than a normal BL Lac host. We found no earlier report of this fading."
 claim_type: new discovery
 status: candidate
