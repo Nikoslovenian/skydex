@@ -106,7 +106,7 @@ The VLASS position lies 0.5" from a faint AllWISE object (W1 = 16.4, W2 = 16.0).
 
 ## Discussion
 
-The emission is weaker at 0.89 GHz than at higher frequencies. This is typical of very compact sources, whose own matter or surrounding gas absorbs the low frequencies, as in young jets. RACS-mid and RACS-high agree with each other, and VLASS, taken two to three years before, was slightly brighter at 3 GHz. There is no sign of fading in these data.
+The emission is weaker at 0.89 GHz than at higher frequencies. This is typical of very compact sources, whose own matter or surrounding gas absorbs the low frequencies, as in young jets. RACS-mid and RACS-high agree with each other, and VLASS, taken in 2017-2019, was slightly brighter at 3 GHz. There is no sign of fading in these data.
 
 Cautions. The distance is unknown, so we cannot say how powerful the source is. The NVSS value is about 5 times its error, and its position is 10" from the object, about 1.5 times what is expected for so faint a source. If the old source were another object, the rise would be larger. A strong flare of an already active nucleus is as possible as a new jet. An optical spectrum and new radio observations at several frequencies on one date would help to separate the explanations.
 

@@ -110,7 +110,7 @@ We compared the NVSS maps (1993-1996) with the RACS-mid maps, at nearly the same
 
 Where the exact day is not known, the survey range is given. The FIRST error is the 5% uncertainty of its scale. The VLASS error does not include the uncertainty of the absolute scale, about 10%.
 
-A Pan-STARRS and Gaia object lies 0.4" from the VLASS position (g = 19.4, r = 19.0, i = 18.9, z = 18.8). It looks like a point. Gaia finds no parallax (-0.34 ± 0.31 mas) and no proper motion (0.27 ± 0.34 and -0.26 ± 0.30 mas per year). Its WISE colour, W1 - W2 = 1.09, is typical of quasars.
+A Pan-STARRS and Gaia object lies 0.3" from the VLASS position (g = 19.4, r = 19.0, i = 18.9, z = 18.8). It looks like a point. Gaia finds no parallax (-0.34 ± 0.31 mas) and no proper motion (0.27 ± 0.34 and -0.26 ± 0.30 mas per year). Its WISE colour, W1 - W2 = 1.09, is typical of quasars.
 
 ## Discussion
 
