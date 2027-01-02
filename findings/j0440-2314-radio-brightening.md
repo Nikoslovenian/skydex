@@ -33,8 +33,8 @@ summary_rows:
     value: "6.9 ± 0.2 mJy"
     dim: "VLASS epoch 1 quick look, total; absolute scale uncertain by about 10%"
   - label: "2 May 2020, 0.8875 GHz"
-    value: "9.7 ± 1.7 mJy"
-    dim: "RACS-low catalogue, total"
+    value: "6.6 ± 1.1 mJy"
+    dim: "RACS-low catalogue, the component on the source"
   - label: "1 January 2021, 1.3675 GHz"
     value: "14.5 ± 0.9 mJy"
     dim: "RACS-mid catalogue, total"
@@ -52,8 +52,8 @@ viewer_data:
         points: [[1.4, 1.33, 0.47]]
       - label: "2017-2019 (VLASS total)"
         points: [[3.0, 6.885, 0.249]]
-      - label: "2019 to 2022 (RACS-low, RACS-mid and RACS-high totals)"
-        points: [[0.8875, 9.676, 1.681], [1.3675, 14.45, 0.94], [1.6555, 12.1, 1.3]]
+      - label: "2019 to 2022 (RACS-low, RACS-mid and RACS-high)"
+        points: [[0.8875, 6.563, 1.142], [1.3675, 14.45, 0.94], [1.6555, 12.1, 1.3]]
 reproduce:
   command: "python findings/code/j0440-2314-radio-brightening/check_radio.py"
   files:
@@ -96,11 +96,11 @@ We compared the NVSS maps (1993-1996) with the RACS-mid maps, at nearly the same
 |---|---|---|---|
 | NVSS | 1993-1996 | 1.4 | below 2.7 mJy |
 | VLASS epoch 1 | 2017-2019 | 3.0 | 6.9 ± 0.2 mJy |
-| RACS-low | 2 May 2020 | 0.8875 | 9.7 ± 1.7 mJy |
+| RACS-low | 2 May 2020 | 0.8875 | 6.6 ± 1.1 mJy |
 | RACS-mid | 1 January 2021 | 1.3675 | 14.5 ± 0.9 mJy |
 | RACS-high | 2021-2022 | 1.6555 | 12.1 ± 1.3 mJy |
 
-Where the exact day is not known, the survey range is given. The VLASS error does not include the uncertainty of the absolute scale, about 10%.
+Where the exact day is not known, the survey range is given. The RACS-low value is the catalogue component that lies 0.7" from the source. The catalogue joins it with a fainter component (3.1 ± 1.3 mJy) 35" to the north, and the sum of both is 9.7 ± 1.7 mJy. An earlier version of this card gave that sum. The VLASS error does not include the uncertainty of the absolute scale, about 10%.
 
 The VLASS position lies 0.2" from a faint infrared source in UKIDSS (K = 17.4), which UKIDSS classes as a galaxy with a probability of 0.90. AllWISE sees it at W1 = 15.8 and W2 = 15.9. Its colour, W1 - W2 = -0.1, shows no sign of a bright active nucleus. Gaia has nothing within 5" and Pan-STARRS nothing within 4".
 
@@ -108,6 +108,6 @@ The VLASS position lies 0.2" from a faint infrared source in UKIDSS (K = 17.4), 
 
 The emission is brightest near 1.4 GHz and weaker at 0.89 and 3 GHz. This may be the shape of a compact young jet, but the surveys were taken on different dates. VLASS came first, in 2017-2019, so the source may also have kept rising until 2021. RACS-mid and RACS-high agree within their errors.
 
-Cautions. The distance is unknown, so we cannot say how powerful the source is. The field lies towards the Taurus clouds of our own Galaxy, 15° from the Galactic plane. A star there could also flare in radio. The galaxy classification and the lack of a Gaia star speak against that, but do not exclude it. The RACS-low position is 8" north of the others and that source looks blurred, so its value is less certain. A strong flare of an old jet is as possible as a new jet. An infrared or optical spectrum and new radio observations at several frequencies on one date would help to separate the explanations.
+Cautions. The distance is unknown, so we cannot say how powerful the source is. The field lies towards the Taurus clouds of our own Galaxy, 15° from the Galactic plane. A star there could also flare in radio. The galaxy classification and the lack of a Gaia star speak against that, but do not exclude it. RACS-low shows a second faint component 35" to the north, which is left out here, so that value is less certain than the others. A strong flare of an old jet is as possible as a new jet. An infrared or optical spectrum and new radio observations at several frequencies on one date would help to separate the explanations.
 
 **Use of AI:** N. Gregorcic Möller started the project, set its goal and directed it. Claude (Anthropic) designed and ran the search, wrote the code, carried out the analysis and checks, and drafted this text. The author takes responsibility for the content.
