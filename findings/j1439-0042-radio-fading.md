@@ -98,7 +98,7 @@ known_check:
   date: "2027-01-02"
   sources: ["SIMBAD (object and NGC 5705, titles of all linked papers)", "Transient Name Server (60 arcsec)", "OpenAlex full text (source names, SHOC 476, NGC 5705 with radio)", "Ofek et al. 2011, variable NVSS and FIRST sources (VizieR)", "Ofek 2017, FIRST sources in nearby galaxies, table 1 (VizieR)", "Reines et al. 2020, radio sources in dwarf galaxies (VizieR)", "Web search", "Skydex"]
   result: "None of these reports radio fading or a supernova here. NED did not answer on that date. Papers in preparation that compare NVSS or FIRST with RACS or VLASS may include it."
-reported_to: "not yet"
+reported_to: "Transient Name Server, AstroNote 2027-5"
 ---
 
 ## Plain-language summary
