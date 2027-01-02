@@ -98,7 +98,7 @@ known_check:
   date: "2027-01-02"
   sources: ["SIMBAD (object record and its list of 15 papers)", "Transient Name Server (60 arcsec)", "OpenAlex full text (source names, EAH09, ZTF18aaizcpj, post-starburst galaxies with radio fading)", "Ferdinand et al. (arXiv:2612.31539), 16 variable post-starburst galaxies", "French et al. (arXiv:2507.21838)", "Ravi et al. 2022 (ApJ 925, 220)", "Web search", "Skydex"]
   result: "None of these reports radio fading of this galaxy. Ferdinand et al. compared VLASS epochs with each other, which does not show a drop that happened before 2017. NED did not answer on that date. Of the 15 papers in SIMBAD we checked the record, not every full text. Later VLASS epochs and LOFAR maps could not be read."
-reported_to: "not yet"
+reported_to: "Transient Name Server, AstroNote 2027-6"
 ---
 
 ## Plain-language summary
