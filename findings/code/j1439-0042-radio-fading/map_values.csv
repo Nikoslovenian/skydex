@@ -1,0 +1,7 @@
+target,survey,peak_mJy_beam,local_noise_mJy_beam
+knot,NVSS 1.4 GHz (1996),38.66,0.54
+knot,RACS-low 0.8875 GHz (2019),14.12,0.33
+knot,RACS-mid 1.3675 GHz (2020-2022),6.72,0.18
+steady neighbour,NVSS 1.4 GHz (1996),31.85,0.55
+steady neighbour,RACS-low 0.8875 GHz (2019),48.98,0.25
+steady neighbour,RACS-mid 1.3675 GHz (2020-2022),28.49,0.17

@@ -1,0 +1,4 @@
+survey,year,flux_mJy,error_mJy,error_source
+NVSS 1.4 GHz,1996.57,47.7,1.8,catalogue
+FIRST 1.4 GHz,1998.61,42.0,2.1,taken as 5 percent
+RACS-mid 1.37 GHz,2021.0,8.6,0.9,taken as 10 percent; date is the middle of 2020-2022
