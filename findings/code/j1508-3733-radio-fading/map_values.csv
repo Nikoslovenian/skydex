@@ -1,0 +1,7 @@
+target,survey,peak_mJy_beam,local_noise_mJy_beam
+galaxy,NVSS 1.4 GHz (1993-1996),13.28,0.48
+galaxy,RACS-low 0.8875 GHz (2019-2020),3.28,0.27
+galaxy,RACS-mid 1.3675 GHz (2020-2022),2.4,0.18
+steady neighbour,NVSS 1.4 GHz (1993-1996),24.46,0.5
+steady neighbour,RACS-low 0.8875 GHz (2019-2020),39.9,0.28
+steady neighbour,RACS-mid 1.3675 GHz (2020-2022),26.53,0.19

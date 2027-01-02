@@ -1,0 +1,5 @@
+survey,year,flux_mJy,error_mJy,error_source
+GB6 4.85 GHz,1987.3,39,5,catalogue; date is the middle of the two runs of 1986 and 1987
+FIRST 1.4 GHz,1994.58,14.7,0.7,taken as 5 percent
+VLASS 3 GHz,2018.0,1.35,0.2,catalogue (mean of two images); date is approximate (epoch 1.1)
+RACS-mid 1.37 GHz,2021.0,2.4,0.2,peak in the map and local noise; date is the middle of 2020-2022
